@@ -3,47 +3,60 @@ title: "Research"
 layout: page
 permalink: /research/
 hide_title: true
+description: "Research by Zijie Zeng on land finance, international finance, exchange rates, and regional economic development."
 ---
+<header class="page-intro">
+  <p class="eyebrow">Research</p>
+  <h1>Questions at the intersection of finance, policy, and development.</h1>
+  <p>My work examines how institutions and international markets shape fiscal choices and economic outcomes.</p>
+</header>
 
-# Working Projects
+<section class="research-section">
+  <div class="section-heading">
+    <p class="eyebrow">Working project</p>
+    <span class="status-pill">In progress</span>
+  </div>
+  <article class="project-card project-card--featured">
+    <h2>Land Finance in China</h2>
+    <p class="project-summary">This project focuses on how China’s land finance system shapes economic growth and wealth inequality.</p>
+  </article>
+</section>
 
-### Exchange Rate Pass-through (ERPT) for Chinese Exports  
-*The Chinese University of Hong Kong (Shenzhen), 2023–2024*  
-Supervised by Haichun Ye  
-- Estimating ERPT under different invoicing schemes and product heterogeneity.
-- Investigating the role of global value chains, financial linkages, and trade networks in shock transmission.
-- Relevant to the Dominant Currency Paradigm and post-2005 RMB dynamics.
+<section class="research-section">
+  <div class="section-heading">
+    <h2>Past research</h2>
+  </div>
 
----
+  <article class="project-card">
+    <p class="project-meta">MIEF Capstone Project · Johns Hopkins University · 2022</p>
+    <h3>Quantifying Public Opinion in Stock Market Research</h3>
+    <p>Applied textual sentiment analysis to New York Times coverage and Google Trends data, developing a two-stage investor interaction model using public sentiment.</p>
+    <p class="project-note">Supervised by Gordon M. Bodnar</p>
+  </article>
 
-# Past Research
+  <article class="project-card">
+    <p class="project-meta">MIEF Applied Research</p>
+    <h3>Exchange Rate Exposure Elasticities in 21 Emerging Markets</h3>
+    <p>Studied the impact of exchange-rate movements on stock returns and the role of trade openness and capital mobility.</p>
+    <p class="project-note">With Zenie Zhu · Supervised by Gordon M. Bodnar</p>
+  </article>
+</section>
 
-### MIEF Capstone Project  
-**Quantify Public Opinion Analysis on Stock Market Research**  
-*Johns Hopkins University, 2022*  
-- Supervised by Gordon M. Bodnar  
-- Applied textual sentiment analysis to NYT and Google Trends.
-- Developed a two-stage investor interaction model using public sentiment data.
-
-### MIEF Applied Research  
-**Exchange Rate Exposure Elasticities in 21 Emerging Markets**  
-- Supervised by Gordon M. Bodnar  
-- Joint work with Zenie Zhu.
-- Studied exchange rate impact on stock returns and the role of capital mobility.
-
-
-### Selected Course Papers
-
-- China's Exchange Rate Formation Mechanism: Reforms and Impacts  
-- Revisiting the Feldstein-Horioka Puzzle  
-- Modeling the Dollar-Pound Sterling Exchange Rate  
-- The Decline in Exchange Rate Pass-Through
-
-
-### Industry Research Reports (East Asia Qianhai Securities, 2022–2023)
-
-- **The Beveridge Curve and U.S. Economic Soft Landing Challenges**  
-  Analysis of labor market tightness and implications for soft landing.
-
-- **Per Capita GDP & Carbon Emissions: Insights for China's Carbon Market**  
-  Policy recommendations for China based on global emissions-GDP trends.
+<section class="research-columns">
+  <div>
+    <p class="eyebrow">Selected course papers</p>
+    <ul class="clean-list">
+      <li>China’s Exchange Rate Formation Mechanism: Reforms and Impacts</li>
+      <li>Revisiting the Feldstein-Horioka Puzzle</li>
+      <li>Modeling the Dollar-Pound Sterling Exchange Rate</li>
+      <li>The Decline in Exchange Rate Pass-Through</li>
+    </ul>
+  </div>
+  <div>
+    <p class="eyebrow">Industry research · 2022–2023</p>
+    <ul class="clean-list">
+      <li><strong>The Beveridge Curve and U.S. Economic Soft Landing Challenges</strong><br><span>Labor-market tightness and the prospects for a soft landing.</span></li>
+      <li><strong>Per Capita GDP & Carbon Emissions</strong><br><span>Policy insights for the development of China’s carbon market.</span></li>
+    </ul>
+  </div>
+</section>

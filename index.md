@@ -3,22 +3,35 @@ title: "Home"
 layout: page
 permalink: /
 hide_title: true
+description: "Zijie Zeng is an Economics Ph.D. student at UConn researching international finance, macroeconomics, and land finance."
 ---
-# Zijie Zeng
+<section class="home-hero">
+  <p class="eyebrow">Economics · University of Connecticut</p>
+  <h1>Zijie Zeng</h1>
+  <p class="hero-lede">Ph.D. student studying international finance, macroeconomics, and the fiscal foundations of economic development.</p>
+  <div class="hero-actions">
+    <a class="button button--primary" href="/research/">Explore research</a>
+    <a class="button button--secondary" href="/assets/zijie-zeng-cv.pdf">Download CV</a>
+  </div>
+  <ul class="contact-list" aria-label="Contact information">
+    <li>Storrs, Connecticut</li>
+    <li><a href="mailto:zijie.zeng@uconn.edu">zijie.zeng@uconn.edu</a></li>
+    <li><a href="tel:+19599950602">+1 (959) 995-0602</a></li>
+  </ul>
+</section>
 
-
-Ph.D. Student in Economics  
-University of Connecticut  
-📍 Storrs, CT, USA  
-📧 [zijie.zeng@uconn.edu](mailto:zijie.zeng@uconn.edu)  
-📞 +1 (959) 995-0602  
-📄 [Download CV (PDF)](/assets/zijie-zeng-cv.pdf)
-
----
-
-Welcome! I am a Ph.D. student in Economics at the University of Connecticut. My research interests lie in **international finance**, **exchange rate dynamics**, and **macroeconomics**. Prior to this, I earned my M.A. in International Economics and Finance from Johns Hopkins University (SAIS) and my B.A. in Economics from UC Davis, including an exchange program at Peking University.
-
-I have worked as a Research Associate at CUHK (Shenzhen) and as a sell-side analyst in Beijing. I’m currently a teaching assistant at UConn, and I have also assisted undergraduate economics courses in China.
-
-You can find more about my [research](/research/) and [teaching](/teaching/).
-
+<section class="home-grid">
+  <div class="about-copy">
+    <p class="eyebrow">About</p>
+    <h2>Research shaped by global markets and public institutions.</h2>
+    <p>I am a Ph.D. student in Economics at the University of Connecticut. My research interests lie in <strong>international finance</strong>, <strong>exchange rate dynamics</strong>, <strong>macroeconomics</strong>, and <strong>land finance</strong>.</p>
+    <p>Before UConn, I earned an M.A. in International Economics and Finance from Johns Hopkins University (SAIS) and a B.A. in Economics from UC Davis, including an exchange program at Peking University.</p>
+    <p>I previously worked as a Research Associate at CUHK (Shenzhen) and as a sell-side analyst in Beijing. I currently teach economics at UConn.</p>
+  </div>
+  <aside class="focus-card">
+    <p class="eyebrow">Current focus</p>
+    <h3>Land finance in China</h3>
+    <p>This project focuses on how China’s land finance system shapes economic growth and wealth inequality.</p>
+    <a class="text-link" href="/research/">View working project <span aria-hidden="true">→</span></a>
+  </aside>
+</section>

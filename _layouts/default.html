@@ -21,6 +21,10 @@
     {% else %}
       {% seo %}
     {% endif %}
+    {% assign social_description = page.description | default: site.description %}
+    <meta name="twitter:description" content="{{ social_description | escape }}">
+    <meta property="og:image:alt" content="Zijie Zeng — Economics Ph.D. Student at the University of Connecticut">
+    <meta name="twitter:image:alt" content="Zijie Zeng — Economics Ph.D. Student at the University of Connecticut">
     {% if site.fonts.preconnect_urls %}
       {% for url in site.fonts.preconnect_urls %}
         <link rel="preconnect" href="{{ url }}" crossorigin />
