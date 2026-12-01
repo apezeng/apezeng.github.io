@@ -1,9 +1,6 @@
-<footer class="footer">
+<footer class="site-footer">
   <div class="container">
-    <div class="copyright  typeset">
-      <small class="small">&copy; {{ site.title }} {{ site.time | date: '%Y' }} · Economics at UConn</small>
-    </div>
-
+    <small>&copy; {{ site.time | date: '%Y' }} {{ site.title | escape }}</small>
     {% include nav-footer.html %}
   </div>
 </footer>

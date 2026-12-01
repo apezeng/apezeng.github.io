@@ -5,50 +5,79 @@ permalink: /teaching/
 hide_title: true
 description: "Teaching experience of Zijie Zeng across microeconomics, macroeconomics, R for economists, economics of crime, energy economics, and statistics."
 ---
-<header class="page-intro">
-  <p class="eyebrow">Teaching</p>
-  <h1>Making economic ideas clear, useful, and rigorous.</h1>
-  <p>Teaching experience across principles, applied computation, statistics, and field courses.</p>
-</header>
+<div class="academic-content academic-page">
+  <h1>Teaching</h1>
 
-<section class="teaching-list">
-  <article class="teaching-card">
-    <div>
-      <p class="project-meta">Storrs, Connecticut</p>
-      <h2>University of Connecticut</h2>
-    </div>
-    <div class="teaching-roles">
-      <section>
-        <h3 class="role-label">Instructor</h3>
-        <ul>
-          <li><span>ECON 1202</span> Principles of Macroeconomics <small>Fall 2026</small></li>
-        </ul>
-      </section>
-      <section>
-        <h3 class="role-label">Teaching Assistant</h3>
-        <ul>
-          <li><span>ECON 1201</span> Principles of Microeconomics <small>Fall 2024</small></li>
-          <li><span>ECON 1202</span> Principles of Macroeconomics <small>Spring 2025</small></li>
-          <li><span>ECON 3321/5321</span> Programming and Computation with R for Economists <small>Fall 2025</small></li>
-          <li><span>ECON 3495</span> Economics of Crime <small>Fall 2025</small></li>
-          <li><span>ECON 2202</span> Intermediate Macroeconomic Theory <small>Spring 2026</small></li>
-          <li><span>ECON 3495</span> Energy Economics <small>Spring 2026</small></li>
-        </ul>
-      </section>
-    </div>
-  </article>
+  <section class="teaching-institution">
+    <h2>University of Connecticut</h2>
+    <p class="entry-meta">Storrs, Connecticut</p>
 
-  <article class="teaching-card">
-    <div>
-      <p class="project-meta">Shenzhen, China</p>
-      <h2>The Chinese University of Hong Kong (Shenzhen)</h2>
-    </div>
-    <section>
-      <h3 class="role-label">Teaching Assistant</h3>
-      <ul>
-        <li><span>ECO 2021</span> Basic Macroeconomics <small>Fall 2023</small></li>
-        <li><span>ECO 2121</span> Basic Statistics <small>Spring 2024</small></li>
+    <div class="teaching-role">
+      <h3>Instructor</h3>
+      <ul class="course-list">
+        <li>
+          <span class="course-code">ECON 1202</span>
+          <span class="course-name">Principles of Macroeconomics</span>
+          <span class="course-term">Fall 2026</span>
+        </li>
       </ul>
-    </section>
-  </article>
-</section>
+    </div>
+
+    <div class="teaching-role">
+      <h3>Teaching Assistant</h3>
+      <ul class="course-list">
+        <li>
+          <span class="course-code">ECON 1201</span>
+          <span class="course-name">Principles of Microeconomics</span>
+          <span class="course-term">Fall 2024</span>
+        </li>
+        <li>
+          <span class="course-code">ECON 1202</span>
+          <span class="course-name">Principles of Macroeconomics</span>
+          <span class="course-term">Spring 2025</span>
+        </li>
+        <li>
+          <span class="course-code">ECON 3321/5321</span>
+          <span class="course-name">Programming and Computation with R for Economists</span>
+          <span class="course-term">Fall 2025</span>
+        </li>
+        <li>
+          <span class="course-code">ECON 3495</span>
+          <span class="course-name">Economics of Crime</span>
+          <span class="course-term">Fall 2025</span>
+        </li>
+        <li>
+          <span class="course-code">ECON 2202</span>
+          <span class="course-name">Intermediate Macroeconomic Theory</span>
+          <span class="course-term">Spring 2026</span>
+        </li>
+        <li>
+          <span class="course-code">ECON 3495</span>
+          <span class="course-name">Energy Economics</span>
+          <span class="course-term">Spring 2026</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="teaching-institution">
+    <h2>The Chinese University of Hong Kong (Shenzhen)</h2>
+    <p class="entry-meta">Shenzhen, China</p>
+
+    <div class="teaching-role">
+      <h3>Teaching Assistant</h3>
+      <ul class="course-list">
+        <li>
+          <span class="course-code">ECO 2021</span>
+          <span class="course-name">Basic Macroeconomics</span>
+          <span class="course-term">Fall 2023</span>
+        </li>
+        <li>
+          <span class="course-code">ECO 2121</span>
+          <span class="course-name">Basic Statistics</span>
+          <span class="course-term">Spring 2024</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+</div>
