@@ -3,17 +3,17 @@ title: "Home"
 layout: page
 permalink: /
 hide_title: true
-description: "Zijie Zeng is an Economics Ph.D. student at UConn studying household finance and macroeconomics."
+description: "Zijie (Albert) Zeng is an Economics Ph.D. student at UConn studying household finance and macroeconomics."
 ---
 <div class="academic-content">
   <section class="profile" aria-labelledby="profile-name">
     <div class="profile-heading">
-      <h1 id="profile-name">Zijie Zeng</h1>
+      <h1 id="profile-name">{{ site.title | escape }}</h1>
       <p class="profile-affiliation">Ph.D. student in Economics<br>University of Connecticut</p>
     </div>
 
     <figure class="profile-portrait">
-      <img src="{{ '/assets/zijie-zeng.webp' | relative_url }}" alt="Portrait of Zijie Zeng" width="900" height="900" fetchpriority="high">
+      <img src="{{ '/assets/zijie-zeng.webp' | relative_url }}" alt="Portrait of {{ site.title | escape }}" width="900" height="900" fetchpriority="high">
     </figure>
 
     <div class="profile-details">

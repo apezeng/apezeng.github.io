@@ -3,7 +3,7 @@ title: "Teaching"
 layout: page
 permalink: /teaching/
 hide_title: true
-description: "Teaching experience of Zijie Zeng across microeconomics, macroeconomics, R for economists, economics of crime, energy economics, and statistics."
+description: "Teaching experience of Zijie (Albert) Zeng across microeconomics, macroeconomics, R for economists, economics of crime, energy economics, and statistics."
 ---
 <div class="academic-content academic-page">
   <h1>Teaching</h1>

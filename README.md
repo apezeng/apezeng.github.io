@@ -1,4 +1,4 @@
-# Zijie Zeng's academic website
+# Zijie (Albert) Zeng's academic website
 
 Update [`teaching.md`](teaching.md) or [`research.md`](research.md) alongside
 [`cv/main.tex`](cv/main.tex) when the same information belongs in the CV.

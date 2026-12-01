@@ -3,7 +3,7 @@ title: "Research"
 layout: page
 permalink: /research/
 hide_title: true
-description: "Research by Zijie Zeng on housing wealth, household credit, and the economic costs of extreme heat."
+description: "Research by Zijie (Albert) Zeng on housing wealth, household credit, and the economic costs of extreme heat."
 ---
 <div class="academic-content academic-page">
   <h1>Research</h1>

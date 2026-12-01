@@ -39,9 +39,9 @@ plugins:
 paginate: 2 # jekyll-paginate > items per page
 paginate_path: blog/page:num # jekyll-paginate > blog page
 jekyll-mentions: https://twitter.com # jekyll-mentions > service used when @replying
-author: Zijie Zeng # jekyll-seo-tag > default author
+author: "Zijie (Albert) Zeng" # jekyll-seo-tag > default author
 social: # jekyll-seo-tag > social overrides
-  name: Zijie Zeng # jekyll-seo-tag > real name
+  name: "Zijie (Albert) Zeng" # jekyll-seo-tag > real name
   links:  # jekyll-seo-tag > social aliases (sameAs)
     - https://www.linkedin.com/in/zijiezeng
     - https://github.com/apezeng
@@ -90,9 +90,9 @@ defaults:
 # 7. Site settings
 encoding: utf-8 # Make sure the encoding is right
 lang: en-US # Set the site language
-title: "Zijie Zeng" # Site name or title, also used in jekyll-seo-tag
+title: "Zijie (Albert) Zeng" # Site name or title, also used in jekyll-seo-tag
 logo: "/assets/logos/zijie-zeng-icon-512.png" # Site logo, also used in jekyll-seo-tag
-description: "Personal academic website of Zijie Zeng, Ph.D. student in Economics at University of Connecticut." # Site description and default description, also used in jekyll-seo-tag
+description: "Personal academic website of Zijie (Albert) Zeng, Ph.D. student in Economics at the University of Connecticut." # Site description and default description, also used in jekyll-seo-tag
 url: "https://apezeng.github.io" # Site url, also used in jekyll-seo-tag
 baseurl: ""
 repo: "https://github.com/apezeng/apezeng.github.io"
