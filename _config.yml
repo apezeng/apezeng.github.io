@@ -91,7 +91,7 @@ defaults:
 encoding: utf-8 # Make sure the encoding is right
 lang: en-US # Set the site language
 title: "Zijie Zeng" # Site name or title, also used in jekyll-seo-tag
-logo: "/assets/logos/logo.svg" # Site logo, also used in jekyll-seo-tag
+logo: "/assets/logos/zijie-zeng-icon-512.png" # Site logo, also used in jekyll-seo-tag
 description: "Personal academic website of Zijie Zeng, Ph.D. student in Economics at University of Connecticut." # Site description and default description, also used in jekyll-seo-tag
 url: "https://apezeng.github.io" # Site url, also used in jekyll-seo-tag
 baseurl: ""
@@ -107,14 +107,10 @@ css_inline: false # Serve the customized stylesheet as a cacheable asset
 
 # 8. Site favicons & manifest icons
 favicons: # Favicons are also used in the manifest file. Syntax is 'size: path'
-  16: '/assets/logos/logo@16px.png'
-  32: '/assets/logos/logo@32px.png'
-  96: '/assets/logos/logo@96px.png'
-  120: '/assets/logos/logo@120px.png'
-  144: '/assets/logos/logo@144px.png'
-  180: '/assets/logos/logo@180px.png'
-  512: '/assets/logos/logo@512px.png'
-  1024: '/assets/logos/logo@1024px.png'
+  32: '/assets/logos/zijie-zeng-icon-32.png'
+  180: '/assets/logos/zijie-zeng-icon-180.png'
+  192: '/assets/logos/zijie-zeng-icon-192.png'
+  512: '/assets/logos/zijie-zeng-icon-512.png'
 
 # 9. Site navigation
 navigation_header:

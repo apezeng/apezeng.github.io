@@ -1,7 +1,10 @@
 {% if site.favicons %}
   {% for icon in site.favicons %}
     <link rel="icon" type="image/png" href="{{ icon[1] | relative_url }}" sizes="{{ icon[0] }}x{{ icon[0] }}">
-    <link rel="apple-touch-icon" sizes="{{ icon[0] }}x{{ icon[0] }}" href="{{ icon[1] | relative_url }}">
+    {% if icon[0] == 180 %}
+      <link rel="apple-touch-icon" sizes="180x180" href="{{ icon[1] | relative_url }}">
+    {% endif %}
   {% endfor %}
+{% elsif site.avatarurl %}
+  <link rel="icon" href="{{ site.avatarurl | append: '?s=32' | relative_url }}">
 {% endif %}
-<link rel="shortcut icon" href="{{ site.avatarurl + '?s=32' | default: site.logo | relative_url }}">
