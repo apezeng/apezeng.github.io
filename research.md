@@ -3,13 +3,25 @@ title: "Research"
 layout: page
 permalink: /research/
 hide_title: true
-description: "Research by Zijie Zeng on land finance, international finance, exchange rates, and regional economic development."
+description: "Research by Zijie Zeng on housing wealth, household credit, land finance, and international finance."
 ---
 <header class="page-intro">
   <p class="eyebrow">Research</p>
   <h1>Questions at the intersection of finance, policy, and development.</h1>
   <p>My work examines how institutions and international markets shape fiscal choices and economic outcomes.</p>
 </header>
+
+<section class="research-section">
+  <div class="section-heading">
+    <p class="eyebrow">Third-year paper</p>
+    <span class="status-pill">In progress</span>
+  </div>
+  <article class="project-card project-card--featured">
+    <p class="project-meta">November 2026</p>
+    <h2>Locked or Kept? Housing Wealth, Credit, and Consumption in China</h2>
+    <p class="project-summary">Using the China Household Finance Survey and a life-cycle model, I study why rising housing wealth generated little additional consumption in China. Owners of multiple homes rarely began renting them out, even after sharp income losses. In the model, income-based caps on mortgage payments limited the spending response of single-home owners.</p>
+  </article>
+</section>
 
 <section class="research-section">
   <div class="section-heading">

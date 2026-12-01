@@ -583,6 +583,11 @@ body {
   border-top: 1px solid var(--line);
 }
 
+.teaching-roles {
+  display: grid;
+  gap: 1.25rem;
+}
+
 .teaching-card {
   display: grid;
   grid-template-columns: minmax(250px, .8fr) minmax(0, 1.4fr);

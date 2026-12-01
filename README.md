@@ -1,4 +1,25 @@
-# [Alembic](https://alembic.darn.es/)
+# Zijie Zeng's academic website
+
+Update [`teaching.md`](teaching.md) or [`research.md`](research.md) alongside
+[`cv/main.tex`](cv/main.tex) when the same information belongs in the CV.
+Keep the homepage's current research summary in [`index.md`](index.md) in sync
+with the Research page. From the repository root, rebuild the downloadable PDF
+with a TeX Live installation that includes `latexmk` and the `baskervillef` package.
+
+```sh
+(
+  set -e
+  cv_build_dir=$(mktemp -d)
+  trap 'rm -rf "$cv_build_dir"' EXIT
+  latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir="$cv_build_dir" cv/main.tex
+  cp "$cv_build_dir/main.pdf" assets/zijie-zeng-cv.pdf
+)
+```
+
+Commit the source, rebuilt PDF, and related page changes together. GitHub Pages
+publishes the PDF at `/assets/zijie-zeng-cv.pdf`.
+
+## [Alembic](https://alembic.darn.es/)
 [![Gem Version](https://badge.fury.io/rb/alembic-jekyll-theme.svg)](https://badge.fury.io/rb/alembic-jekyll-theme)
 
 ⚗ A Jekyll boilerplate theme designed to be a starting point for any Jekyll website.

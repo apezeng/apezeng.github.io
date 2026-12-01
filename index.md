@@ -30,8 +30,8 @@ description: "Zijie Zeng is an Economics Ph.D. student at UConn researching inte
   </div>
   <aside class="focus-card">
     <p class="eyebrow">Current focus</p>
-    <h3>Land finance in China</h3>
-    <p>This project focuses on how China’s land finance system shapes economic growth and wealth inequality.</p>
-    <a class="text-link" href="/research/">View working project <span aria-hidden="true">→</span></a>
+    <h3>Locked or Kept? Housing Wealth, Credit, and Consumption in China</h3>
+    <p>My third-year paper asks why rising housing wealth led to so little extra consumption in China.</p>
+    <a class="text-link" href="/research/">View research <span aria-hidden="true">→</span></a>
   </aside>
 </section>
