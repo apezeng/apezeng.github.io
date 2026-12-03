@@ -16,6 +16,11 @@ description: "Teaching experience of Zijie (Albert) Zeng across microeconomics, 
       <h3>Instructor</h3>
       <ul class="course-list">
         <li>
+          <span class="course-code">ECON 2212Q</span>
+          <span class="course-name">Quantitative Intermediate Macroeconomics</span>
+          <span class="course-term">Spring 2027</span>
+        </li>
+        <li>
           <span class="course-code">ECON 1202</span>
           <span class="course-name">Principles of Macroeconomics</span>
           <span class="course-term">Fall 2026</span>
@@ -44,7 +49,7 @@ description: "Teaching experience of Zijie (Albert) Zeng across microeconomics, 
         <li>
           <span class="course-code">ECON 3495</span>
           <span class="course-name">Economics of Crime</span>
-          <span class="course-term">Fall 2025</span>
+          <span class="course-term">Fall 2025,<br>Spring 2027</span>
         </li>
         <li>
           <span class="course-code">ECON 2202</span>
@@ -54,7 +59,7 @@ description: "Teaching experience of Zijie (Albert) Zeng across microeconomics, 
         <li>
           <span class="course-code">ECON 3495</span>
           <span class="course-name">Energy Economics</span>
-          <span class="course-term">Spring 2026</span>
+          <span class="course-term">Spring 2026,<br>Spring 2027</span>
         </li>
       </ul>
     </div>
