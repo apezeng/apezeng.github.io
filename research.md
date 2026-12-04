@@ -16,7 +16,7 @@ description: "Research by Zijie (Albert) Zeng on housing wealth, household credi
 
   <article class="research-entry">
     <h2>Excess Heat Risk and Economic Loss Analysis in Connecticut</h2>
-    <p class="entry-meta">University of Connecticut</p>
+    <p class="entry-meta">University of Connecticut · With Mohammad Shahriyar Parvez and Oluwaseun (Moses) Akinola</p>
     <p>This interdisciplinary NSF Research Traineeship project combines satellite and weather data to estimate the economic cost of extreme heat in Connecticut.</p>
   </article>
 </div>
