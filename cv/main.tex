@@ -1,6 +1,6 @@
-\documentclass[letterpaper,11pt]{article}
+\documentclass[letterpaper,10pt]{article}
 \linespread{0.9}
-\usepackage[margin=1in, vmargin=0.55in]{geometry}
+\usepackage[margin=0.8in, vmargin=0.45in]{geometry}
 \usepackage{titlesec}
 \usepackage{multicol}
 \usepackage[hidelinks]{hyperref}
@@ -15,14 +15,14 @@
 \renewcommand{\footrulewidth}{0pt}
 
 \setlength{\tabcolsep}{0in}
-\setlength{\multicolsep}{5pt}
+\setlength{\multicolsep}{2pt}
 \setlength{\footskip}{10pt}
 \setlength{\parindent}{0pt}
 
 % Section Title Formatting
 \titleformat{\section}{
   \vspace{-10pt}\scshape\large
-}{}{0em}{}[\titlerule\vspace{-10pt}]
+}{}{0em}{}[\titlerule\vspace{-7pt}]
 
 
 \newcommand{\resumeSubheading}[4]{
@@ -30,13 +30,13 @@
     \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & #2 \\
       \textit{\small #3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-6pt}
+    \end{tabular*}\vspace{-5pt}
 }
 
 \newcommand{\resumeItem}[1]{\item \small #1 \vspace{-4pt}}
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, topsep=3pt, itemsep=4pt, parsep=0pt]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[topsep=5pt, itemsep=4pt, parsep=0pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}}
 
 % Begin Document
@@ -44,7 +44,7 @@
 
 \begin{center}
   {\LARGE \textbf{Zijie Zeng}}\\
-  \vspace{2pt}
+  \vspace{0pt}
   \begin{multicols}{2}
     \begin{flushleft}
       365 Fairfield Way, Unit 1063\\
@@ -59,7 +59,7 @@
 
 % Education Section
 \section{Education}
-\begin{itemize}[leftmargin=0.15in, label={}, itemsep=2pt, parsep=1pt, topsep=3pt]
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=4pt, parsep=1pt, topsep=3pt]
   \resumeSubheading
     {University of Connecticut}{2024 -- Present}
     {Ph.D. in Economics}{Storrs, CT, USA}
@@ -84,6 +84,11 @@
     This interdisciplinary NSF Research Traineeship project combines satellite and weather data to estimate the economic cost of extreme heat in Connecticut.}
 \resumeSubHeadingListEnd
 
+\section{Conference Presentations}
+\resumeSubHeadingListStart
+  \item {\small 66th Annual Meeting of the Western Regional Science Association (WRSA), Carlsbad, CA (scheduled)} \hfill February 2027
+\resumeSubHeadingListEnd
+
 \section{Academic Appointments}
 \resumeSubHeadingListStart
   \resumeSubheading
@@ -93,10 +98,7 @@
       \resumeItem{Supervisor: \href{https://sites.google.com/view/haichunye}{Haichun YE}}
       \resumeItem{Research Area: International Finance}
     \resumeItemListEnd
-    \vspace{-2em}
-  \resumeSubheading
-    {}{}
-    {Teaching Assistant}{2023 -- 2024}
+  \item {\small\textit{Teaching Assistant}\hfill\textit{2023 -- 2024}}\vspace{-5pt}
     \resumeItemListStart
       \resumeItem{ECO2021: Basic Macroeconomics (Fall 2023)}
       \resumeItem{ECO2121: Basic Statistics (Spring 2024)}
@@ -109,7 +111,7 @@
       \resumeItem{ECON 2212Q: Quantitative Intermediate Macroeconomics (Spring 2027)}
       \resumeItem{ECON 1202: Principles of Macroeconomics (Fall 2026)}
     \resumeItemListEnd
-  \item \textit{\small Teaching Assistant}\vspace{-6pt}
+  \item \textit{\small Teaching Assistant}\vspace{-5pt}
     \resumeItemListStart
       \resumeItem{ECON 1201: Principles of Microeconomics (Fall 2024)}
       \resumeItem{ECON 1202: Principles of Macroeconomics (Spring 2025)}
@@ -120,8 +122,9 @@
     \resumeItemListEnd
 \resumeSubHeadingListEnd
 
-\section{Awards \& Honors}
+\section{Funding \& Awards}
 \resumeSubHeadingListStart
+  \item \textbf{WRSA Conference Attendance Scholarship}\hfill 2027
   \item \textbf{University of Connecticut}\hfill Storrs, CT, USA
     \begin{itemize}[leftmargin=0.15in, label={}, nosep]
       \item Predoctoral Fellowship \hfill 2024-2025
