@@ -17,7 +17,7 @@ description: "Zijie (Albert) Zeng is an Economics Ph.D. student at UConn studyin
     </figure>
 
     <div class="profile-details">
-      <p>I study household finance and macroeconomics. My current work looks at how housing wealth and access to credit shape household spending in China. I am also interested in international finance, exchange rates, and land finance.</p>
+      <p>I study household finance and macroeconomics. My current work looks at how housing wealth and access to credit shape household spending in China.</p>
       <p>Before UConn, I earned an M.A. in International Economics and Finance from Johns Hopkins University (SAIS) and a B.A. in Economics from UC Davis, including an exchange at Peking University. I previously worked as a research associate at CUHK (Shenzhen) and as a sell-side analyst in Beijing.</p>
       <ul class="profile-contact" aria-label="Contact information">
         <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>

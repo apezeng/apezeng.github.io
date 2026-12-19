@@ -1,163 +1,117 @@
-\documentclass[letterpaper,10pt]{article}
-\linespread{0.9}
-\usepackage[margin=0.8in, vmargin=0.45in]{geometry}
-\usepackage{titlesec}
-\usepackage{multicol}
-\usepackage[hidelinks]{hyperref}
-\usepackage{enumitem}
-\usepackage{fancyhdr}
-\usepackage{baskervillef}
+\documentclass[letterpaper,11pt]{article}
 \usepackage[T1]{fontenc}
-
+\usepackage{baskervillef}
+\usepackage[margin=0.9in,top=0.78in,bottom=0.85in,footskip=28pt]{geometry}
+\usepackage{titlesec,fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\cvname}{Zijie (Albert) Zeng}
+\hypersetup{pdftitle={\cvname\space | Curriculum Vitae},pdfauthor={\cvname}}
+\setlength{\parindent}{0pt}
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[L]{\small\cvname}
+\fancyfoot[R]{\small\thepage}
+\titleformat{\section}{\large\scshape}{}{0pt}{}[\vspace{2pt}\titlerule]
+\titlespacing*{\section}{0pt}{16pt}{7pt}
+\newcommand{\dated}[2]{#1\hfill\mbox{#2}\par}
+\newcommand{\school}[3]{\dated{\textbf{#1}}{#2}#3\par}
+\newcommand{\role}[1]{\vspace{6pt}\textit{#1}\par}
+\newenvironment{courses}{\par\small\renewcommand{\arraystretch}{1.5}%
+  \begin{tabular*}{\linewidth}{@{}p{82pt}@{\hspace{10pt}}l@{\extracolsep{\fill}}r@{}}}%
+  {\end{tabular*}\par}
 
-\setlength{\tabcolsep}{0in}
-\setlength{\multicolsep}{2pt}
-\setlength{\footskip}{10pt}
-\setlength{\parindent}{0pt}
-
-% Section Title Formatting
-\titleformat{\section}{
-  \vspace{-10pt}\scshape\large
-}{}{0em}{}[\titlerule\vspace{-7pt}]
-
-
-\newcommand{\resumeSubheading}[4]{
-  \item
-    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
-      \textbf{#1} & #2 \\
-      \textit{\small #3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-5pt}
+\begin{document}
+{\centering
+  {\LARGE\bfseries \cvname\par}
+  \vspace{5pt}
+  Department of Economics \enspace\textperiodcentered\enspace University of Connecticut\par
+  \href{mailto:zijie.zeng@uconn.edu}{zijie.zeng@uconn.edu}
+  \enspace\textperiodcentered\enspace
+  \href{https://apezeng.github.io/}{apezeng.github.io}\par
 }
 
-\newcommand{\resumeItem}[1]{\item \small #1 \vspace{-4pt}}
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, topsep=3pt, itemsep=4pt, parsep=0pt]}
-\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[topsep=5pt, itemsep=4pt, parsep=0pt]}
-\newcommand{\resumeItemListEnd}{\end{itemize}}
-
-% Begin Document
-\begin{document}
-
-\begin{center}
-  {\LARGE \textbf{Zijie Zeng}}\\
-  \vspace{0pt}
-  \begin{multicols}{2}
-    \begin{flushleft}
-      365 Fairfield Way, Unit 1063\\
-      Storrs, CT 06269
-    \end{flushleft}
-    \begin{flushright}
-      \href{mailto:zijie.zeng@uconn.edu}{\texttt{zijie.zeng@uconn.edu}}\\
-      Tel: +1 (959) 995-0602
-    \end{flushright}
-  \end{multicols}
-\end{center}
-
-% Education Section
 \section{Education}
-\begin{itemize}[leftmargin=0.15in, label={}, itemsep=4pt, parsep=1pt, topsep=3pt]
-  \resumeSubheading
-    {University of Connecticut}{2024 -- Present}
-    {Ph.D. in Economics}{Storrs, CT, USA}
-  \resumeSubheading
-    {Johns Hopkins University}{2021 -- 2022}
-    {Master of Arts in International Economics and Finance (MIEF)}{Washington, DC, USA}
-  \resumeSubheading
-    {University of California, Davis}{2015 -- 2019}
-    {Bachelor of Arts in Economics}{Davis, CA, USA}
-    \resumeItemListStart
-      \resumeItem{Exchange Program, Peking University (2017 -- 2018)}
-    \resumeItemListEnd
-  \item Passed Level III of the CFA Program
-\end{itemize}
+\school{University of Connecticut}{2024--Present}{Ph.D. in Economics}
+\medskip
+\school{Johns Hopkins University, SAIS}{2021--2022}{M.A. in International Economics and Finance (MIEF)}
+\medskip
+\school{University of California, Davis}{2015--2019}{B.A. in Economics}
+{\small Exchange program, Peking University (2017--2018)\par}
+
+\section{Research Fields}
+Household Finance, Macroeconomics
 
 \section{Research}
-\resumeSubHeadingListStart
-  \item \textbf{Locked or Kept? Housing Wealth, Credit, and Consumption in China}\\
-    {\small Third-year paper (November 2026). Uses household survey data and a life-cycle model to examine why China's housing boom generated little additional consumption.}
-  \item \textbf{Excess Heat Risk and Economic Loss Analysis in Connecticut}\\
-    {\small With Mohammad Shahriyar Parvez and Oluwaseun (Moses) Akinola\\
-    This interdisciplinary NSF Research Traineeship project combines satellite and weather data to estimate the economic cost of extreme heat in Connecticut.}
-\resumeSubHeadingListEnd
+\textbf{\href{https://apezeng.github.io/research/\#third-year-paper}{Locked or Kept? Housing Wealth, Credit, and Consumption in China}}\par
+\textit{Third-year paper, November 2026}\par
+\smallskip
+I use household survey data and a life-cycle model to study why Chinese homeowners spent so little of their housing gains. Owners of multiple homes rarely began renting them out after sharp income losses. In my model, income-based repayment limits constrain borrowing by single-home owners.\par
+\medskip
+\textbf{Excess Heat Risk and Economic Loss Analysis in Connecticut}\par
+\textit{With Mohammad Shahriyar Parvez and Oluwaseun (Moses) Akinola}\par
+\smallskip
+In this interdisciplinary NSF Research Traineeship project, we combine satellite and weather data to estimate the economic cost of extreme heat in Connecticut.
 
 \section{Conference Presentations}
-\resumeSubHeadingListStart
-  \item {\small 66th Annual Meeting of the Western Regional Science Association (WRSA), Carlsbad, CA (scheduled)} \hfill February 2027
-\resumeSubHeadingListEnd
+\dated{66th Annual Meeting of the Western Regional Science Association (WRSA)}{February 2027}
+Carlsbad, CA \textit{(scheduled)}
 
-\section{Academic Appointments}
-\resumeSubHeadingListStart
-  \resumeSubheading
-    {The Chinese University of Hong Kong (Shenzhen)}{2023 -- 2024}
-    {Research Associate}{Shenzhen, China}
-    \resumeItemListStart
-      \resumeItem{Supervisor: \href{https://sites.google.com/view/haichunye}{Haichun YE}}
-      \resumeItem{Research Area: International Finance}
-    \resumeItemListEnd
-  \item {\small\textit{Teaching Assistant}\hfill\textit{2023 -- 2024}}\vspace{-5pt}
-    \resumeItemListStart
-      \resumeItem{ECO2021: Basic Macroeconomics (Fall 2023)}
-      \resumeItem{ECO2121: Basic Statistics (Spring 2024)}
-    \resumeItemListEnd
+\section{Fellowships, Grants \& Awards}
+\begingroup
+\setlength{\parskip}{4pt}
+\dated{WRSA Conference Attendance Scholarship}{2027}
+\dated{NSF Research Traineeship (NRT) Fellowship (\$34,000), University of Connecticut}{2025--2026}
+\dated{Timothy A. \& Beverly C. Holt Economics Fellowship, University of Connecticut}{2025}
+\dated{Graduate Assistantships, University of Connecticut}{2024--2026}
+\dated{Predoctoral Fellowship, University of Connecticut}{2024--2025}
+\dated{MIEF Scholarship, Johns Hopkins University, SAIS}{2021}
+\endgroup
 
-  \resumeSubheading
-    {University of Connecticut}{2024 -- Present}
-    {Instructor}{Storrs, CT, USA}
-    \resumeItemListStart
-      \resumeItem{ECON 2212Q: Quantitative Intermediate Macroeconomics (Spring 2027)}
-      \resumeItem{ECON 1202: Principles of Macroeconomics (Fall 2026)}
-    \resumeItemListEnd
-  \item \textit{\small Teaching Assistant}\vspace{-5pt}
-    \resumeItemListStart
-      \resumeItem{ECON 1201: Principles of Microeconomics (Fall 2024)}
-      \resumeItem{ECON 1202: Principles of Macroeconomics (Spring 2025)}
-      \resumeItem{ECON 3321/5321: Programming and Computation with R for Economists (Fall 2025)}
-      \resumeItem{ECON 3495: Economics of Crime (Fall 2025, Spring 2027)}
-      \resumeItem{ECON 2202: Intermediate Macroeconomic Theory (Spring 2026)}
-      \resumeItem{ECON 3495: Energy Economics (Spring 2026, Spring 2027)}
-    \resumeItemListEnd
-\resumeSubHeadingListEnd
+\newpage
+\titlespacing*{\section}{0pt}{22pt}{10pt}
+\section{Teaching Experience}
+\textbf{University of Connecticut}\par
+\role{Instructor}
+\begin{courses}
+ECON 2212Q & Quantitative Intermediate Macroeconomics & Spring 2027\\
+ECON 1202 & Principles of Macroeconomics & Fall 2026
+\end{courses}
 
-\section{Funding \& Awards}
-\resumeSubHeadingListStart
-  \item \textbf{WRSA Conference Attendance Scholarship}\hfill 2027
-  \item \textbf{University of Connecticut}\hfill Storrs, CT, USA
-    \begin{itemize}[leftmargin=0.15in, label={}, nosep]
-      \item Predoctoral Fellowship \hfill 2024-2025
-      \item Graduate Assistantships \hfill 2024--2026
-      \item Timothy A. \& Beverly C. Holt Economics Fellowship \hfill 2025
-      \item NSF Research Traineeship (NRT) Fellowship (\$34,000) \hfill 2025-2026
-    \end{itemize}
+\role{Teaching Assistant}
+\begin{courses}
+ECON 3495 & Energy Economics & Spring 2026, Spring 2027\\
+ECON 3495 & Economics of Crime & Fall 2025, Spring 2027\\
+ECON 2202 & Intermediate Macroeconomic Theory & Spring 2026\\
+ECON 3321/5321 & Programming and Computation with R for Economists & Fall 2025\\
+ECON 1202 & Principles of Macroeconomics & Spring 2025\\
+ECON 1201 & Principles of Microeconomics & Fall 2024
+\end{courses}
 
-  \resumeSubheading
-    {Johns Hopkins University, SAIS}{2021}
-    {MIEF Scholarship}{Washington, DC, USA}
-\resumeSubHeadingListEnd
+\bigskip
+\textbf{The Chinese University of Hong Kong (Shenzhen)}\par
+\role{Teaching Assistant}
+\begin{courses}
+ECO 2121 & Basic Statistics & Spring 2024\\
+ECO 2021 & Basic Macroeconomics & Fall 2023
+\end{courses}
 
-% Work Experience Section
-\section{Work Experience}
-\resumeSubHeadingListStart
-  \resumeSubheading
-    {East Asia Qianhai Securities}{2022 -- 2023}
-    {Financial Analyst, Sell-Side}{Beijing, China}
-    \resumeItemListStart
-      \resumeItem{Led the Equity Strategies group.}
-    \resumeItemListEnd
+\section{Research Experience}
+\dated{\textbf{The Chinese University of Hong Kong (Shenzhen)}}{2023--2024}
+Research Associate in International Finance\par
+Supervisor: \href{https://sites.google.com/view/haichunye}{Haichun Ye}
 
-  \resumeSubheading
-    {Huaxi Securities}{2020 -- 2021}
-    {Financial Analyst Intern, Sell-Side}{Beijing, China}
-    \resumeItemListStart
-      \resumeItem{Contributed to the Macroeconomics research group.}
-    \resumeItemListEnd
+\section{Professional Experience}
+\dated{\textbf{East Asia Qianhai Securities}, Sell-Side Financial Analyst, Beijing}{2022--2023}
+\medskip
+\dated{\textbf{Huaxi Securities}, Sell-Side Financial Analyst Intern, Beijing}{2020--2021}
+\medskip
+\dated{\textbf{General International Education Consulting}, Strategic Analyst Intern, Beijing}{2019--2020}
 
-  \resumeSubheading
-    {General International Education Consulting}{2019 -- 2020}
-    {Strategic Analyst Intern}{Beijing, China}
-\resumeSubHeadingListEnd
-
+\section{Additional Information}
+\begin{tabular}{@{}l@{\hspace{16pt}}l@{}}
+\textit{Professional Exams} & Passed Level III of the CFA Program\\[5pt]
+\textit{Programming} & Python, R, Stata\\[5pt]
+\textit{Languages} & Chinese, English
+\end{tabular}
 \end{document}
